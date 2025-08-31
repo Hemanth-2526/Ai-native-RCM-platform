@@ -1,0 +1,35 @@
+{
+  "name": "rails",
+  "version": "1.0.0",
+  "description": "Local DHPO/Payer mock gateway for AI-powered RCM demo",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon --watch src --ext ts,js --exec \"npx tsx src/server.ts\"",
+    "start": "npx tsx src/server.ts",
+    "health": "node -e \"require('http').get('http://localhost:9090/health',r=>r.pipe(process.stdout))\""
+  },
+  "keywords": [
+    "rcm",
+    "fhir",
+    "gateway",
+    "mock",
+    "dhpo",
+    "payer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "uuid": "^11.1.0",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
